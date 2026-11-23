@@ -34,7 +34,7 @@ Some News
 
 * Oct. 2026 - Accepted by CSCloud'26: __*TrustQAT: Towards Trustworthy Quantization-Aware Training for Neural Networks*__.   
 
-* Oct. 2026 - Two papers accepted by ML4PS workshop:  
+* Oct. 2026 - Two papers accepted by Machine Learning and the Physical Sciences (ML4PS) 2026 workshop:  
   __*LEAF: LUT-aware Efficient Attention on FPGAs*__. [\[PDF\]](https://arxiv.org/pdf/2610.27078)     
   __*SCRAMJet: A Ultra Low Latency JetClass-Scale Transformer for the HL-LHC Level-1 Trigger*__. [\[PDF\]](https://arxiv.org/abs/2611.00086) 
     
