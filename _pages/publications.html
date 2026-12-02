@@ -1,36 +1,22 @@
 ---
-layout: archive
 title: "Publications"
 permalink: /publications/
-author_profile: true
+excerpt: "Selected publications by Zhiqiang Que on hardware-aware machine learning, FPGA accelerators, and design automation."
 ---
 
-{% if site.author.googlescholar %}
-   <div class="wordwrap">You can find my articles on <a href="{{site.author.googlescholar}}">Google Scholar</a> or <a href="https://dblp.uni-trier.de/pers/hd/q/Que:Zhiqiang.html">DBLP list</a>.</div>
-{% endif %}
+<p>Selected publications. For the full bibliography, see <a href="{{ site.author.googlescholar }}">Google Scholar</a>, <a href="https://dblp.uni-trier.de/pers/hd/q/Que:Zhiqiang.html">DBLP</a>, or <a href="{{ site.author.uri }}">my University of Bristol profile</a>.</p>
 
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
+{% assign by_year = site.data.selected_publications | group_by: "year" %}
+{% for group in by_year %}
+  <h2>{{ group.name }}</h2>
+  <ul class="selected-publications">
+    {% for entry in group.items %}
+      <li>
+        <h3>{{ entry.title | escape }}</h3>
+        <p>{{ entry.authors | escape }}</p>
+        <p class="publication-venue">{{ entry.venue | escape }}{% if entry.award %} · <strong>{{ entry.award | escape }}</strong>{% endif %}</p>
+        {% include publication-links.html publication=entry show_doi=true %}
+      </li>
     {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+  </ul>
+{% endfor %}

@@ -1,0 +1,63 @@
+.page__content {
+  .research-intro {
+    max-width: 27ch;
+    margin: 0.5em 0 0.75em;
+    font-family: $sans-serif;
+    font-size: clamp(1.35rem, 3vw, 2rem);
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .research-actions,
+  .publication-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em 0.85em;
+  }
+
+  .featured-research {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: 0.85rem;
+    margin: 0 0 1rem;
+  }
+
+  .featured-research article {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    border: 1px solid var(--global-dark-border-color);
+    border-radius: $border-radius;
+  }
+
+  .featured-research h3,
+  .selected-publications h3 {
+    margin: 0 0 0.35em;
+  }
+
+  .featured-research p,
+  .selected-publications p {
+    margin: 0 0 0.65em;
+  }
+
+  .publication-venue,
+  .publication-links {
+    font-size: $type-size-6;
+  }
+
+  .featured-research .publication-links {
+    margin-top: auto;
+    margin-bottom: 0;
+  }
+
+  .selected-publications {
+    padding-left: 0;
+    list-style: none;
+  }
+
+  .selected-publications li {
+    margin: 0 0 1.1em;
+    padding-bottom: 0.65em;
+    border-bottom: 1px solid var(--global-border-color);
+  }
+}

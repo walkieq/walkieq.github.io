@@ -1,0 +1,11 @@
+<div class="featured-research">
+  {% assign featured = site.data.selected_publications | where_exp: "entry", "entry.summary" %}
+  {% for entry in featured %}
+    <article>
+      <h3>{{ entry.name | escape }}</h3>
+      <p class="publication-venue">{{ entry.venue | escape }} {{ entry.year }}{% if entry.award %} · <strong>{{ entry.award | escape }}</strong>{% endif %}</p>
+      <p>{{ entry.summary | escape }}</p>
+      {% include publication-links.html publication=entry %}
+    </article>
+  {% endfor %}
+</div>

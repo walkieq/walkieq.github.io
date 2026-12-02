@@ -1,0 +1,75 @@
+- name: HGQ-LUT
+  title: "HGQ-LUT: Fast LUT-Aware Training and Efficient Architectures for DNN Inference"
+  authors: "Chang Sun, Zhiqiang Que, Bakhtiar Zadeh, Qibin Liu, Kevin H. Alvarez, Wayne Luk, and Maria Spiropulu"
+  venue: "IEEE FCCM"
+  year: 2026
+  award: "Best Paper Award"
+  summary: "Train quantized neural networks that map directly to FPGA lookup tables, using a resource model to explore accuracy and hardware cost."
+  doi: https://doi.org/10.1109/FCCM68464.2026.00017
+  arxiv: https://arxiv.org/abs/2604.22293
+  code: https://github.com/calad0i/HGQ-LUT-AE
+
+- name: Alkaid
+  title: "Alkaid: A Compiler Framework for Ultra-Low-Latency Kernels on Hardware"
+  authors: "Chang Sun, Zhiqiang Que, Dimitrios Danopoulos, Maurizio Pierini, Wayne Luk, and Maria Spiropulu"
+  venue: "IEEE ICCD"
+  year: 2026
+  summary: "An open-source compiler that generates RTL or HLS-ready code in seconds for static dataflow kernels with sub-microsecond latency targets."
+  arxiv: https://arxiv.org/abs/2610.04808
+  code: https://github.com/calad0i/alkaid
+
+- name: SCRAMJet
+  title: "SCRAMJet: An Ultra Low Latency JetClass-Scale Transformer for the HL-LHC Level-1 Trigger"
+  authors: "Aadeesh Sharma, Chang Sun, Lauri Laatu, Arianna Cox, Benedikt Maier, Alexander Tapper, Maria Spiropulu, Wayne Luk, and Zhiqiang Que"
+  venue: "Machine Learning and the Physical Sciences workshop"
+  year: 2026
+  summary: "A JetClass transformer developed in collaboration, building on an MSc project at Imperial College London. The design achieves 147 ns inference latency on a single Virtex UltraScale+ VU13P FPGA."
+  arxiv: https://arxiv.org/abs/2611.00086
+  code: https://github.com/Aaddy-1/hgq-jetformer
+
+- name: FQTree
+  title: "FQTree: Fine-Grained Quantization and Hardware Generation of Boosted Decision Trees"
+  authors: "Zhiqiang Que, Chang Sun, Haiyang Wang, Dinesh Pamunuwa, Roshan Weerasekera, Qijia Tang, Bakhtiar Zadeh, Wayne Luk, and Maria Spiropulu"
+  venue: "IEEE ASAP"
+  year: 2026
+  doi: https://doi.org/10.1109/ASAP71856.2026.00019
+  arxiv: https://arxiv.org/abs/2608.12140
+  code: https://github.com/ecs-bristol/FQTree
+
+- name: HGQ
+  title: "HGQ: High Granularity Quantization for Real-time Neural Networks on FPGAs"
+  authors: "Chang Sun, Zhiqiang Que, Thea K. Årrestad, Vladimir Loncar, Jennifer Ngadiuba, Wayne Luk, and Maria Spiropulu"
+  venue: "ACM/SIGDA FPGA"
+  year: 2026
+  doi: https://doi.org/10.1145/3748173.3779200
+  arxiv: https://arxiv.org/abs/2405.00645
+  code: https://github.com/calad0i/HGQ2
+
+- name: da4ml
+  title: "da4ml: Distributed Arithmetic for Real-time Neural Networks on FPGAs"
+  authors: "Chang Sun, Zhiqiang Que, Vladimir Loncar, Wayne Luk, and Maria Spiropulu"
+  venue: "ACM Transactions on Reconfigurable Technology and Systems"
+  year: 2026
+  doi: https://doi.org/10.1145/3777387
+  arxiv: https://arxiv.org/abs/2507.04535
+  code: https://github.com/calad0i/da4ml
+
+- name: JEDI-linear
+  title: "JEDI-linear: Fast and Efficient Graph Neural Networks for Jet Tagging on FPGAs"
+  authors: "Zhiqiang Que, Chang Sun, Sudarshan Paramesvaran, Emyr John Clement, Katerina Karakoulaki, Christopher Brown, Lauri Laatu, Arianna Cox, Alexander Tapper, Wayne Luk, and Maria Spiropulu"
+  venue: "IEEE FPT"
+  year: 2025
+  award: "Best Paper Award"
+  summary: "An FPGA graph neural network for jet tagging that restructures message passing to reduce latency and hardware cost."
+  doi: https://doi.org/10.1109/ICFPT67023.2025.00030
+  arxiv: https://arxiv.org/abs/2508.15468
+  code: https://github.com/calad0i/JEDI-linear
+
+- name: LL-GNN
+  title: "LL-GNN: Low Latency Graph Neural Networks on FPGAs for High Energy Physics"
+  authors: "Zhiqiang Que, Hongxiang Fan, Marcus Loo, He Li, Michaela Blott, Maurizio Pierini, Alexander Tapper, and Wayne Luk"
+  venue: "ACM Transactions on Embedded Computing Systems"
+  year: 2024
+  doi: https://doi.org/10.1145/3640464
+  arxiv: https://arxiv.org/abs/2209.14065
+  code: https://github.com/walkieq/GNN-JEDInet-FPGA

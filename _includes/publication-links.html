@@ -1,0 +1,8 @@
+{% assign publication = include.publication %}
+<p class="publication-links">
+  {% if publication.doi and include.show_doi %}
+    <a href="{{ publication.doi }}" aria-label="DOI for {{ publication.name | escape }}">DOI</a>
+  {% endif %}
+  <a href="{{ publication.arxiv }}" aria-label="arXiv paper for {{ publication.name | escape }}">arXiv</a>
+  <a href="{{ publication.code }}" aria-label="Code for {{ publication.name | escape }}">Code</a>
+</p>
