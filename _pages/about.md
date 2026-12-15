@@ -30,6 +30,8 @@ If you are interested, please email Dr Que (zque [DOT] bristol [AT] gmail [DOT] 
 
 Some News
 ======
+* Dec. 2026 - Accepted by FPGA'27: __*TFlux: Spatial Dataflow Acceleration of Tensor Network Contraction for Quantum Supremacy Circuit Simulation*__.       
+
 * Nov. 2026 - Invited to serve on the [FCCM 2027](https://www.fccm.org) TPC, welcome to submit!
 
 * Oct. 2026 - Accepted by CSCloud'26: __*TrustQAT: Towards Trustworthy Quantization-Aware Training for Neural Networks*__.   
