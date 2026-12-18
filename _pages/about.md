@@ -9,14 +9,15 @@ redirect_from:
 
 I am a Lecturer (Assistant Professor, US equivalent) in the School of Electrical, Electronic and Mechanical Engineering (EEME) at the University of Bristol, leading the Efficient Computing and Systems(ECS) Research Lab. My work focuses on efficient ML/AI algorithms, hardware and systems, as well as design automation.
 
-With over 12 years of experience across academia and industry, I recently served as a Research Associate in the Custom Computing Research Group working with [Prof. Wayne Luk](https://www.doc.ic.ac.uk/~wl) in the [Department of Computing](https://www.imperial.ac.uk/computing/) at [Imperial College London](https://www.imperial.ac.uk/). Prior to that, I was an FPGA Specialist at China Financial Futures Exchange, where I developed ultra-low-latency FinTech computing systems. Earlier in my career, I worked as a Senior Engineer at Marvell Semiconductor, specialising in CPU microarchitecture design and verification. I received PhD from Imperial College London, and both MSc and BSc degrees from Shanghai Jiao Tong University.
+With over 15 years of experience across academia and industry, I recently served as a Research Associate in the Custom Computing Research Group working with [Prof. Wayne Luk](https://www.doc.ic.ac.uk/~wl) in the [Department of Computing](https://www.imperial.ac.uk/computing/) at [Imperial College London](https://www.imperial.ac.uk/). Prior to that, I was an FPGA Specialist at China Financial Futures Exchange, where I developed ultra-low-latency FinTech computing systems. Earlier in my career, I worked as a Senior Engineer at Marvell Semiconductor, specialising in CPU microarchitecture design and verification. I received PhD from Imperial College London, and both MSc and BSc degrees from Shanghai Jiao Tong University.
 
 My research centers on 
 * Efficient ML/AI hardware and systems;
 * Efficient ML/AI algorithm;
 * Domain-specific hardware architecture; 
-* Design automation. 
+* Design automation.   
 
+I have been involved in developing advanced low-latency hardware designs for experimental high energy physics applications, in collaboration with researchers at CERN, Caltech, and Imperial College. This research has received the Best Paper Awards at international conferences [FCCM 2026](https://ieeexplore.ieee.org/document/11552695) and [FPT 2025](https://ieeexplore.ieee.org/document/11363785).
 
 PhD opportunities (2027 entry) and Internship
 ======
@@ -31,6 +32,8 @@ If you are interested, please email Dr Que (zque [DOT] bristol [AT] gmail [DOT] 
 Some News
 ======
 * Dec. 2026 - Accepted by FPGA'27: __*TFlux: Spatial Dataflow Acceleration of Tensor Network Contraction for Quantum Supremacy Circuit Simulation*__.       
+
+* Dec. 2026 - Invited to serve on the [FPL 2027](https://2027.fpl.org) TPC, welcome to submit!
 
 * Nov. 2026 - Invited to serve on the [FCCM 2027](https://www.fccm.org) TPC, welcome to submit!
 
